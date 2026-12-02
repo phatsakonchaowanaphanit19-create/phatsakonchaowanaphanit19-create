@@ -11,7 +11,7 @@ I'm a Precision engineer with hands-on experience in production line testing, pr
 ### 🌟 About Me
 
 - 🎓 Graduated with a Bachelor's degree in Precision Engineering from [Suranaree university of technology](https://www.sut.ac.th/)
-- 🏆 GPA 3.17
+- 🏆 GPA 2.55
 - 🚀 Focused on **Project Engineering, Process Engineering & Material Engineering Root Cause Analysis (RCA) , Troubleshooting**
 - ⚙️ Experienced in **Fixture inspect, Network Setup, Module Programming , Continuous improvement and cost reduction & Debugging**
 - 🌎 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](ใส่ลิงก์LinkedInของคุณ) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)]((https://web.facebook.com/Phatsakhon/))
